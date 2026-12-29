@@ -1,0 +1,9 @@
+# No secrets here: the warehouse is a local file. Run dbt from this folder.
+freethrow:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/nba.duckdb
+      schema: main
+      threads: 4

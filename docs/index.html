@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What if your team never missed a free throw?</title>
+<meta name="description" content="How many more games would each NBA team win if it made every free throw?">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>What if your team never missed a free throw?</h1>
+    <p class="lede" id="lede"></p>
+  </header>
+
+  <div class="controls">
+    <label>Season <select id="season"></select></label>
+    <label>Team <select id="team"></select></label>
+  </div>
+
+  <section aria-labelledby="h-games">
+    <h2 id="h-games"></h2>
+    <p id="p-games"></p>
+    <figure>
+      <ul class="legend" id="legend"></ul>
+      <div id="games"></div>
+      <figcaption id="cap-games"></figcaption>
+      <details id="d-games"><summary>Show the games as a table</summary><div class="scroll"></div></details>
+    </figure>
+  </section>
+
+  <section aria-labelledby="h-teams">
+    <h2 id="h-teams"></h2>
+    <p id="p-teams"></p>
+    <figure>
+      <ul class="legend">
+        <li><span class="dot actual"></span>Actual wins</li>
+        <li><span class="dot win"></span>Wins if they made every free throw</li>
+      </ul>
+      <div id="teams"></div>
+      <figcaption>A tied game counts as half a win. Select a row to highlight that team.</figcaption>
+      <details id="d-teams"><summary>Show the teams as a table</summary><div class="scroll"></div></details>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Nobody shoots 100%</h2>
+    <p id="p-reality"></p>
+  </section>
+
+  <section class="method">
+    <h2>How this works</h2>
+    <p>For every regular season loss, I gave the losing team the points from the free throws it missed and checked the final score again. Only that team improves, and its opponent's score stays the same.</p>
+    <p>That is a simplification. A made free throw also takes away a possible offensive rebound, and a different score changes how teams foul and play late in a game. For the smaller improvement, each miss gets the same chance of going in, and the wins are the average over every way that could play out.</p>
+    <p>Data from NBA.com, through the open source nba_api package, with ESPN as a backup. This project is not affiliated with the NBA.</p>
+  </section>
+</main>
+<div id="tip" role="status" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+models:
+  - name: fct_scenario_games
+    columns:
+      - name: who_improves
+        description: one_team = only this team shoots better; both_teams = its opponent does too.
+        data_tests:
+          - accepted_values:
+              arguments: {values: [one_team, both_teams]}
+  - name: mart_team_seasons
+    columns:
+      - name: extra_wins
+        description: Expected wins gained over the games actually played, with a tie worth half a win.
+        data_tests: [not_null]
+      - name: extra_wins_per_82
+        description: extra_wins scaled to a full season. Use this to compare a partial season.
+  - name: mart_league_summary
+    columns:
+      - name: pct_losses_to_wins
+        data_tests: [not_null]

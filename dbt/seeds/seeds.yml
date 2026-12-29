@@ -1,0 +1,13 @@
+seeds:
+  - name: scenarios
+    description: The "what if" cases. Add a row to test another one.
+    config:
+      column_types: {scenario: varchar, scenario_label: varchar, lever: varchar, lever_value: double}
+    columns:
+      - name: scenario
+        data_tests: [unique, not_null]
+      - name: lever
+        description: add = add lever_value to the team's FT%; set = shoot lever_value; best = match the season's best team.
+        data_tests:
+          - accepted_values:
+              arguments: {values: [add, set, best]}

@@ -1,0 +1,4 @@
+scenario,scenario_label,lever,lever_value
+plus_5,+5 percentage points,add,0.05
+league_best,Match the league's best team,best,
+perfect,Make every free throw,set,1.0

@@ -1,0 +1,22 @@
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: team_games
+        description: LeagueGameFinder output (or the same columns from ESPN), loaded as is by pipeline.py.
+
+models:
+  - name: stg_team_games
+    columns:
+      - name: game_id
+        data_tests: [not_null]
+      - name: team_id
+        data_tests: [not_null]
+      - name: points
+        data_tests: [not_null]
+      - name: ft_missed
+        data_tests: [not_null]
+      - name: season
+        data_tests:
+          - accepted_values:
+              arguments: {values: ["2025-26", "2026-27"]}

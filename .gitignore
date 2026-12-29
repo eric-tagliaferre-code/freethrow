@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+# Keep the raw downloads: the daily job builds on them.
+data/*
+!data/raw/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+logs/
+.env
+# Old version. Contains a hardcoded MongoDB login: never commit it.
+historic/
