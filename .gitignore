@@ -9,5 +9,3 @@ dbt/dbt_packages/
 dbt/.user.yml
 logs/
 .env
-# Old version. Contains a hardcoded MongoDB login: never commit it.
-historic/

@@ -67,6 +67,3 @@ Defined in `dbt/seeds/scenarios.csv`. Add a row to test another one.
   strategy.
 - It uses the final score, including overtime, so it does not model games that
   would have ended in regulation.
-
-`historic/` is the previous version, kept for reference. It contains a MongoDB
-login, so it is ignored by git.
